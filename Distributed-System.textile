@@ -1,3 +1,19 @@
 浅谈一个网页打开的全过程（涉及DNS、CDN、Nginx负载均衡等）
-https://blog.csdn.net/king_a_123/article/details/52785516
+https://www.jianshu.com/p/635503c40601
+
+CDN
+Nignx(反向代理，负载均衡) 单点故障-- 集群
+Web应用服务器（LVS）-- Session
+缓存服务器（Redis， MEMCache）
+* Hash取余算法
+* 一致性Hash算法
+数据库服务器
+* 读写分离
+* 分库分表
+消息队列
+* 异步 
+* 解耦
+事务
+两阶段提交协议
+
 
