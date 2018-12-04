@@ -9,15 +9,18 @@ BASE（Basically Available基本可用，Soft State软状态，Eventually consis
 数据库与应用分离
 应用服务器走向集群 (负载均衡 Session粘滞，Session复制，共享Session服务器，基于Cookie) 
 
+单点故障
+集群
+
 CDN（Content Delivery Network内容分发网络）将一些相对静态的资源放在距离最终用户较近的机房
-Nignx(反向代理，负载均衡) 单点故障-- 集群
+Nignx(反向代理，负载均衡)-- 动静分离
 Web应用服务器（LVS
 缓存（Redis， Memcached）本地缓存和分布式缓存服务器
-* 固定Hash算法
-* 一致性Hash算法
+* 固定Hash算法（新加入缓存服务器导致大量缓存失效）
+* 一致性Hash算法（虚拟服务器防止负载不均匀）
 数据库服务器
 * 读写分离
-* 主从复制
+* 主从复制（同步双写，异步双写）
 * 分库分表
    * * 垂直拆分
      把数据库中不同的业务数据拆分到不同的数据库中
