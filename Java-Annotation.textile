@@ -1,11 +1,13 @@
-What's annotations? When? Why? How?
+# What's annotations? When? Why? How?
 Annotation is meta data. 描述数据的数据
-注解 vs 注释
-可以把注解理解为代码里的特殊标记，这些标记可以在编译，类加载，运行时被读取，并执行相应的处理。通过注解开发人员可以在不改变原有代码和逻辑的情况下在源代码中嵌入补充信息。
 JDK5 (2004.9.30)
-JDK5  内置注解
-@Override, @Deprecated, @SupressWarning
-Spring 注解(2.5)， Junit 4注解， Lombok  注解
+# 注解 vs 注释?
+可以把注解理解为代码里的特殊标记，这些标记可以在编译，类加载，运行时被读取，并执行相应的处理。通过注解开发人员可以在不改变原有代码和逻辑的情况下在源代码中嵌入补充信息。
+# JDK 内置注解
+@Override, @Deprecated, @SupressWarning，@SafeVarargs (JDK1.7 抑制“堆污染”警告), @FunctionalInterface (JDK1.8指定某个接口必须是函数式接口), @Repeatable(JDK1.8 在同一个声明上使用多次)
+# 第三方注解
+Spring(2.5), JUnit4, Lombok, Swagger, AspectJ
+# 自定义注解
 @Target(ElementType.METHOD)
 @Retention(RetentionPolicy.RUNTIME)
 public @interface test() {
