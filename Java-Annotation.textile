@@ -6,26 +6,25 @@ JDK5 (2004.9.30)
 # JDK 内置注解
 @Override, @Deprecated, @SupressWarning，@SafeVarargs (JDK1.7 抑制“堆污染”警告), @FunctionalInterface (JDK1.8指定某个接口必须是函数式接口), @Repeatable(JDK1.8 在同一个声明上使用多次)
 # 第三方注解
-Spring(2.5), JUnit4, Lombok, Swagger, AspectJ
+Spring(2.5), JUnit4, Lombok, Swagger, Jackson, AspectJ
 # 自定义注解
 @Target(ElementType.METHOD)
 @Retention(RetentionPolicy.RUNTIME)
 public @interface test() {
- 
+    public String value() default "";
 }
- 
+# # 元注解
 @Target: 作用域 (CONSTRUCTOR, FIELD, LOCAL_VARIABLE, METHOD, PACKAGE, PARAMETER, TYPE) --- package-info.java
 @Retention: 生命周期(SOURCE, CLASS, RUNTIME) default: CLASS
 @Documented:将此注解包含在Javadoc中
 @Inherited: 允许子类继承父类中的注解
- 
-注解元素的类型
-所有的基本类型(int, float, boolean etc)
-String, Class, enum, Annotation, 以及以上类型的数组
-注解处理器
+# # 注解元素的类型
+所有的基本类型(int, float, boolean etc), String, Class, enum, Annotation, 以及以上类型的数组
+https://www.mkyong.com/java/java-custom-annotations-example/
+
+# 注解处理器
 RUNTIME: 反射
-SOURCE: APT(Annotation Processing Tool)  --- Lombok  
-插入式注解处理器API (Pluggable Annotation Processing API, JDK1.6)
+SOURCE: 插入式注解处理器API (Pluggable Annotation Processing API, JDK1.6) --- Lombok (修改抽象语法树)
  
 Sonar 代码审查
 https://www.jianshu.com/p/422f151fccd3
