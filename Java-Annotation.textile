@@ -6,8 +6,8 @@ JDK5 (2004.9.30)
 # JDK 内置注解
 @Override, @Deprecated, @SupressWarning，@SafeVarargs (JDK1.7 抑制“堆污染”警告), @FunctionalInterface (JDK1.8指定某个接口必须是函数式接口), @Repeatable(JDK1.8 在同一个声明上使用多次)
 # 第三方注解
-Spring(2.5), JUnit4, Lombok, Swagger, Jackson, AspectJ
-# 自定义注解
+Spring(2.5)---XML, JUnit4, Lombok, Swagger, Jackson, AspectJ
+# 定义注解
 @Target(ElementType.METHOD)
 @Retention(RetentionPolicy.RUNTIME)
 public @interface test() {
@@ -15,7 +15,7 @@ public @interface test() {
 }
 * 元注解
 @Target: 作用域 (CONSTRUCTOR, FIELD, LOCAL_VARIABLE, METHOD, PACKAGE, PARAMETER, TYPE) --- package-info.java
-@Retention: 生命周期(SOURCE, CLASS, RUNTIME) default: CLASS
+@Retention: 生命周期(SOURCE, CLASS--not be retained at runtime, RUNTIME)
 @Documented:将此注解包含在Javadoc中
 @Inherited: 允许子类继承父类中的注解
 * 注解元素的类型
@@ -23,16 +23,13 @@ public @interface test() {
 https://www.mkyong.com/java/java-custom-annotations-example/
 
 # 注解处理器
-RUNTIME: 反射
+RUNTIME: Reflection
 SOURCE: 插入式注解处理器API (Pluggable Annotation Processing API, JDK1.6) --- Lombok (修改抽象语法树)
- 
-Sonar 代码审查
-https://www.jianshu.com/p/422f151fccd3
-
-Java提供的javac.exe工具有一个-processor选项，该选项可指定一个Annotation处理器，如果在编译java源文件时指定了该Annotation处理器，那么这个Annotation处理器将会在编译时提取并处理Java源文件中的Annotaion.
-每一个Annoataion处理器都需要实现javax.annotataion.processor包下的Processor接口，不过实现该接口必须实现该接口下的所有的方法，因此通常会采用继承AbstractProcessor的方式来实现Annotation的处理器。一个Annotation处理器可以处理一个或多个Annotaion注解。
 javac -processor HibernateAnnotationProcessor Person.java
 https://www.cnblogs.com/HDK2016/p/6914521.html
+https://www.jianshu.com/p/422f151fccd3
+-processor选项可指定一个Annotation处理器，将会在编译时提取并处理Java源文件中的Annotaion.
+
 CLASS： Javassit, Apache BCEL 
  
 Spring注解原理
