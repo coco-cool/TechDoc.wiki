@@ -1,12 +1,12 @@
-	1.	What's annotations? When? Why? How?
+What's annotations? When? Why? How?
 Annotation is meta data. 描述数据的数据
-	1.	注解 vs 注释
+注解 vs 注释
 可以把注解理解为代码里的特殊标记，这些标记可以在编译，类加载，运行时被读取，并执行相应的处理。通过注解开发人员可以在不改变原有代码和逻辑的情况下在源代码中嵌入补充信息。
-	1.	JDK5 (2004.9.30)
-	2.	JDK5  内置注解
-@Override, @@Deprecated, @SupressWarning
-	1.	Spring 注解(2.5)， Junit 4注解， Lombok  注解
-	2.	@Target(ElementType.METHOD)
+JDK5 (2004.9.30)
+JDK5  内置注解
+@Override, @Deprecated, @SupressWarning
+Spring 注解(2.5)， Junit 4注解， Lombok  注解
+@Target(ElementType.METHOD)
 @Retention(RetentionPolicy.RUNTIME)
 public @interface test() {
  
@@ -17,10 +17,10 @@ public @interface test() {
 @Documented:将此注解包含在Javadoc中
 @Inherited: 允许子类继承父类中的注解
  
-	1.	 注解元素的类型
+注解元素的类型
 所有的基本类型(int, float, boolean etc)
 String, Class, enum, Annotation, 以及以上类型的数组
-	1.	注解处理器
+注解处理器
 RUNTIME: 反射
 SOURCE: APT(Annotation Processing Tool)  --- Lombok  
 插入式注解处理器API (Pluggable Annotation Processing API, JDK1.6)
