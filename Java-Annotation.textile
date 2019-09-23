@@ -22,10 +22,10 @@ public @interface test() {
 所有的基本类型(int, float, boolean etc), String, Class, enum, Annotation, 以及以上类型的数组
 https://www.mkyong.com/java/java-custom-annotations-example/
 # 注解处理器
-##RUNTIME: Reflection
-##SOURCE: 插入式注解处理器API (Pluggable Annotation Processing API, JDK1.6) --- Lombok (修改抽象语法树)
+## RUNTIME: Reflection
+## SOURCE: 插入式注解处理器API (Pluggable Annotation Processing API, JDK1.6) --- Lombok (修改抽象语法树)
 javac -processor HibernateAnnotationProcessor Person.java
 https://www.cnblogs.com/HDK2016/p/6914521.html
 https://www.jianshu.com/p/422f151fccd3
 -processor选项可指定一个Annotation处理器，将会在编译时提取并处理Java源文件中的Annotaion.
-##CLASS： Javassit, Apache BCEL
+## CLASS： Javassit, Apache BCEL --- AspectJ
