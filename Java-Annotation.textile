@@ -13,12 +13,12 @@ Spring(2.5), JUnit4, Lombok, Swagger, Jackson, AspectJ
 public @interface test() {
     public String value() default "";
 }
-# # # 元注解
+* 元注解
 @Target: 作用域 (CONSTRUCTOR, FIELD, LOCAL_VARIABLE, METHOD, PACKAGE, PARAMETER, TYPE) --- package-info.java
 @Retention: 生命周期(SOURCE, CLASS, RUNTIME) default: CLASS
 @Documented:将此注解包含在Javadoc中
 @Inherited: 允许子类继承父类中的注解
-# # # 注解元素的类型
+* 注解元素的类型
 所有的基本类型(int, float, boolean etc), String, Class, enum, Annotation, 以及以上类型的数组
 https://www.mkyong.com/java/java-custom-annotations-example/
 
