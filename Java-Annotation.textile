@@ -1,6 +1,7 @@
-# What's annotations? When? Why? How?
+# What's annotations? 
 Annotation is meta data. 描述数据的数据
 JDK5 (2004.9.30)
+SpringBoot 自动注解 @Conditional注解
 # 注解 vs 注释?
 可以把注解理解为代码里的特殊标记，这些标记可以在编译，类加载，运行时被读取，并执行相应的处理。通过注解开发人员可以在不改变原有代码和逻辑的情况下在源代码中嵌入补充信息。
 # JDK 内置注解
