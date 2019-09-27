@@ -11,7 +11,7 @@ Spring(2.5)---XML, JUnit4, Lombok, Swagger, Jackson, AspectJ
 # 定义注解
 @Target(ElementType.METHOD)
 @Retention(RetentionPolicy.RUNTIME)
-public @interface test() {
+public @interface test {
     public String value() default "";
 }
 ## 元注解
